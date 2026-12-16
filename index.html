@@ -53,8 +53,8 @@ img.dk{display:none}
 /* vector logo: ink follows the theme, orange stays; lettering bottom is 32/189 above the box bottom */
 .logo .lgv{height:38px;width:auto;aspect-ratio:387/189;display:inline-block;vertical-align:calc(-38px * 32 / 189);margin-right:.3px;color:var(--ink)}
 .chero .lg .lgv{display:block;width:100%;max-width:420px;height:auto;margin-inline:auto;color:var(--ink)}
-/* wordmark: Outfit x-height (0.475em) matches the TARC lettering (94/189 of 38px); gap C-to-dot equals dot-to-s */
-.logo .wm{font:400 36px/1 'Outfit',sans-serif;letter-spacing:0;font-kerning:none}.logo .wm b{font-weight:400}
+/* wordmark: Outfit 38px: x-height tops line up with the TARC lettering (measured live at 4x); gap C-to-dot equals dot-to-s */
+.logo .wm{font:400 38px/1 'Outfit',sans-serif;letter-spacing:0;font-kerning:none}.logo .wm b{font-weight:400}
 .logo img.dk,:root[data-theme=dark] .logo img.lt{display:none}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .logo img.dk{display:inline-block}:root:not([data-theme=light]) .logo img.lt{display:none}}
 .hd-r{display:flex;align-items:center;gap:20px}
@@ -84,9 +84,9 @@ nav a:hover{color:var(--ink)}
 .plumb .k-ink{stroke:var(--ink)}.plumb .k-mute{stroke:var(--mute)}.plumb .k-faint{stroke:var(--line)}.plumb .k-or{stroke:var(--or3)}
 @media(prefers-reduced-motion:reduce){.pin{height:auto}.pin>.ghero{position:static;min-height:0;padding-top:0}}
 .chero .lg img{width:100%;max-width:420px;margin-inline:auto;border-radius:6px}
-/* TARC.SPACE lockup: same proportions as the header (logo 38px : wordmark 36px) */
+/* TARC.SPACE lockup: same proportions as the header (logo 38px : wordmark 38px) */
 .lks{display:block;width:max-content;margin-inline:auto;white-space:nowrap;line-height:1;font-size:clamp(46px,6.4vw,82px);color:var(--ink)}
-.chero .lks .lgv{display:inline-block;width:auto;max-width:none;height:1.0556em;aspect-ratio:387/189;vertical-align:calc(-1.0556em * 32 / 189);margin:0 .008em 0 0}
+.chero .lks .lgv{display:inline-block;width:auto;max-width:none;height:1em;aspect-ratio:387/189;vertical-align:calc(-1em * 32 / 189);margin:0 .008em 0 0}
 .lks .wm{font:400 1em/1 'Outfit',sans-serif;letter-spacing:0;font-kerning:none}.lks .wm b{color:var(--or);font-weight:400}
 @media(max-width:820px){.hero .w,.ghero .w,.chero .w{grid-template-columns:minmax(0,1fr);padding-block:40px;gap:28px}.chero .lg{order:-1}.chero .lg .lgv{max-width:300px}}
 
