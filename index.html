@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TARC.SPACE — House plans and architecture, Abuja</title>
-<meta name="claude:search" content="Draft website for TARC.SPACE, an architecture studio in Abuja, Nigeria, that sells ready-to-build house plans. Visitors browse plan listings marked Price on request and enquire by WhatsApp or email. Burnt orange and charcoal brand colours, an elevation drawing in the hero, plan cards, a short process, portfolio, about and contact sections.">
-<meta name="description" content="TARC.SPACE: ready-to-build house plans and architectural design from Abuja. The TARC Standard: Built Right, the First Time.">
+<title>TARC.SPACE — House plans, design and build, Abuja</title>
+<meta name="claude:search" content="Draft website for TARC.SPACE, a design-and-build company in Abuja, Nigeria, that sells ready-to-build house plans. Visitors browse plan listings marked Price on request and enquire by WhatsApp or email. Burnt orange and charcoal brand colours, an elevation drawing in the hero, plan cards, a short process, portfolio, about and contact sections.">
+<meta name="description" content="TARC.SPACE: ready-to-build house plans, design and build from Abuja. The TARC Standard: Built Right, the First Time.">
 <meta name="theme-color" content="#B45F06">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,8 +40,9 @@ p{margin:0 0 14px}
 /* header */
 header{position:sticky;top:0;z-index:5;background:#fff;color:var(--ch);border-bottom:3px solid var(--or)}
 header .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
-.logo{display:block;text-decoration:none}
-.logo img{height:46px;width:auto}
+.logo{display:flex;align-items:center;gap:6px;text-decoration:none;font:800 22px var(--disp);color:var(--ch);letter-spacing:.03em}
+.logo b{color:var(--or)}
+.logo img{height:40px;width:auto}
 nav{display:flex;gap:18px;font-size:15px}
 nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1;color:var(--or)}
 @media(max-width:720px){nav .hm{display:none}}
@@ -95,7 +96,7 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padd
 </head>
 <body>
 <header><div class="w">
-  <a class="logo" href="#top"><img src="logo.png" alt="TARC" width="387" height="192"></a>
+  <a class="logo" href="#top" aria-label="TARC.SPACE home"><img src="logo.png" alt="" width="387" height="189"><span><b>.</b>SPACE</span></a>
   <nav><a href="#plans">Plans</a><a class="hm" href="#how">How it works</a><a class="hm" href="#work">Work</a><a href="#contact">Contact</a></nav>
 </div></header>
 
@@ -104,7 +105,7 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padd
   <div>
     <span class="tag">The TARC Standard: Built Right, the First Time.</span>
     <h1>House plans from Abuja, ready to build.</h1>
-    <p>Choose a finished design, or start from your own sketch. Every TARC.SPACE plan comes with full drawings and a 3D walkthrough, so you see the house before the first block is laid.</p>
+    <p>Choose a finished design, or start from your own sketch. Every TARC.SPACE plan comes with full technical plans and a 3D walkthrough, so you see the house before the first block is laid.</p>
     <div class="cta">
       <a class="btn bo" href="#plans">Browse plans</a>
       <a class="btn bl" href="https://wa.me/2348062516291?text=Hello%20TARC.SPACE%2C%20I%27d%20like%20to%20ask%20about%20a%20house%20plan." target="_blank" rel="noopener">Chat on WhatsApp</a>
@@ -139,8 +140,8 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padd
   <div class="steps">
     <div class="step"><b>Choose or sketch</b><p>Pick a plan from the catalogue, or send us your hand sketch or an old printed plan.</p></div>
     <div class="step"><b>See it in 3D</b><p>We turn it into a clean plan and a 3D walkthrough, so you can walk the rooms before you build.</p></div>
-    <div class="step"><b>Refine</b><p>Adjust rooms, finishes and layout with the architect until it fits your plot and budget.</p></div>
-    <div class="step"><b>Build right</b><p>Receive construction drawings, with site supervision and project management available.</p></div>
+    <div class="step"><b>Refine</b><p>Adjust rooms, finishes and layout with your lead consultant until it fits your plot and budget.</p></div>
+    <div class="step"><b>Build right</b><p>Receive technical plans for your build. Plans for planning approval are reviewed and sealed by an ARCON-registered partner.</p></div>
   </div>
 </div></section>
 
@@ -153,10 +154,10 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padd
 
 <section class="alt" id="about"><div class="w">
   <h2>About TARC.SPACE</h2>
-  <p class="lede">TARC.SPACE is the architecture and design studio of TARC Consulting, led by architect Toby T. Chidolue in Abuja. We design homes and developments, then see them through construction.</p>
+  <p class="lede">TARC.SPACE is the design-and-build arm of TARC Group in Abuja, led by Toby T. Chidolue, Lead Consultant. We plan, design and build homes and developments, and see them through to handover.</p>
   <div class="svc">
-    <div><h3>Architectural design</h3><p>Houses, terraces and estates, from concept to construction drawings and 3D visuals.</p></div>
-    <div><h3>Construction project management</h3><p>Supervision, quality control and clear reporting from groundbreaking to handover.</p></div>
+    <div><h3>Design and technical plans</h3><p>Houses, terraces and estates, from concept documents to technical plans and 3D visuals.</p></div>
+    <div><h3>Building and renovation</h3><p>Construction, renovation and site delivery, with project management by our sister company TARC Consulting.</p></div>
     <div><h3>Ready-made house plans</h3><p>Tested designs you can buy and build, adapted to your plot.</p></div>
   </div>
 </div></section>
