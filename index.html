@@ -19,7 +19,7 @@
 --disp:'Century Gothic','Outfit',sans-serif;--body:'Google Sans','Plus Jakarta Sans',sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:68px}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);overflow-x:clip}
 a{color:inherit}
@@ -38,12 +38,12 @@ p{margin:0 0 14px}
 .ph{display:inline-block;font:700 11px var(--body);letter-spacing:.02em;padding:3px 8px;border-radius:3px;background:#D97706;color:#fff}
 
 /* header */
-header{position:sticky;top:0;z-index:5;background:var(--ch);color:#fff}
-header .w{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
-.logo{font:800 22px var(--disp);text-decoration:none;letter-spacing:.02em}
-.logo b{color:var(--or3)}
+header{position:sticky;top:0;z-index:5;background:#fff;color:var(--ch);border-bottom:3px solid var(--or)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{display:block;text-decoration:none}
+.logo img{height:46px;width:auto}
 nav{display:flex;gap:18px;font-size:15px}
-nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1;color:var(--amb)}
+nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1;color:var(--or)}
 @media(max-width:720px){nav .hm{display:none}}
 
 /* hero */
@@ -95,7 +95,7 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padd
 </head>
 <body>
 <header><div class="w">
-  <a class="logo" href="#top" aria-label="TARC.SPACE home">TARC<b>.</b>SPACE</a>
+  <a class="logo" href="#top"><img src="logo.png" alt="TARC" width="387" height="192"></a>
   <nav><a href="#plans">Plans</a><a class="hm" href="#how">How it works</a><a class="hm" href="#work">Work</a><a href="#contact">Contact</a></nav>
 </div></header>
 
