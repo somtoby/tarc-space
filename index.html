@@ -126,6 +126,7 @@ footer .w span:first-child::before{content:"";display:inline-block;width:6px;hei
 .note{font-size:13px;color:var(--mute);margin-top:16px}
 
 .tkl{display:flex;align-items:center;gap:10px;margin:0;font:400 24px/1 'Josefin Sans',sans-serif;letter-spacing:0;color:var(--tkd)}.tkl svg{width:36px;height:36px;flex:none}.tkl b{font-weight:600;color:#B45F06}:root{--tkd:light-dark(#303030,#F7F3EE)}
+.tpl{display:flex;align-items:center;gap:10px;margin:0;font:400 24px/1 'Josefin Sans',sans-serif;letter-spacing:0;color:var(--tkd)}.tpl svg{width:36px;height:36px;flex:none;isolation:isolate}.tpl path{opacity:.9;mix-blend-mode:multiply}.tpl .r1{fill:#F6B26B}.tpl .r2{fill:#B45F06}.tpl .r3{fill:light-dark(#E3E3E3,#6B6B6B)}.tpl .r4{fill:light-dark(#303030,#F7F3EE)}:root[data-theme=dark] .tpl path{mix-blend-mode:screen}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tpl path{mix-blend-mode:screen}}
 .tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin-top:28px}
 .tool{border:1px solid var(--line);border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:10px;background:var(--card)}
 .tool .th{display:flex;align-items:center;justify-content:space-between;gap:12px}.tool h3{margin:0}
@@ -352,12 +353,12 @@ nav a.cur{color:var(--ink);border-bottom-color:var(--or)}
       <div class="cta"><a class="btn bo" href="https://somtoby.github.io/tarckeeper/" target="_blank" rel="noopener">Sign in</a><a class="btn bl" href="https://wa.me/2348062516291?text=Hello%20TARC%2C%20I%27d%20like%20to%20get%20started%20with%20tarcKeeper." target="_blank" rel="noopener">Get started</a></div>
     </article>
     <article class="tool">
-      <div class="th"><h3>Choir Admin</h3><span class="ph">In testing</span></div>
-      <p class="for">Rosters, dues and a music library for church choirs.</p>
-      <p>Your choir keeps its own Google Sheet and Drive folder. The app is a simple window onto them for members, finances and music sheets. Now being tested with a parish choir in Abuja.</p>
+      <div class="th"><h3 class="tpl" aria-label="Tarcapella"><svg viewBox="-36 -36 72 72" aria-hidden="true"><path class="r1" fill-rule="evenodd" d="M-32 -12a20 20 0 1 0 40 0a20 20 0 1 0 -40 0ZM-29.5 -12a17.5 17.5 0 1 0 35 0a17.5 17.5 0 1 0 -35 0ZM-28.5 -12a16.5 16.5 0 1 0 33 0a16.5 16.5 0 1 0 -33 0ZM-25.5 -12a13.5 13.5 0 1 0 27 0a13.5 13.5 0 1 0 -27 0ZM-24.8 -12a12.8 12.8 0 1 0 25.6 0a12.8 12.8 0 1 0 -25.6 0ZM-21.5 -12a9.5 9.5 0 1 0 19 0a9.5 9.5 0 1 0 -19 0ZM-20.9 -12a8.9 8.9 0 1 0 17.8 0a8.9 8.9 0 1 0 -17.8 0Z"/><path class="r2" fill-rule="evenodd" d="M-8 -12a20 20 0 1 0 40 0a20 20 0 1 0 -40 0ZM-5.5 -12a17.5 17.5 0 1 0 35 0a17.5 17.5 0 1 0 -35 0ZM-4.5 -12a16.5 16.5 0 1 0 33 0a16.5 16.5 0 1 0 -33 0ZM-1.5 -12a13.5 13.5 0 1 0 27 0a13.5 13.5 0 1 0 -27 0ZM-0.8 -12a12.8 12.8 0 1 0 25.6 0a12.8 12.8 0 1 0 -25.6 0ZM2.5 -12a9.5 9.5 0 1 0 19 0a9.5 9.5 0 1 0 -19 0ZM3.1 -12a8.9 8.9 0 1 0 17.8 0a8.9 8.9 0 1 0 -17.8 0Z"/><path class="r3" fill-rule="evenodd" d="M-32 12a20 20 0 1 0 40 0a20 20 0 1 0 -40 0ZM-29.5 12a17.5 17.5 0 1 0 35 0a17.5 17.5 0 1 0 -35 0ZM-28.5 12a16.5 16.5 0 1 0 33 0a16.5 16.5 0 1 0 -33 0ZM-25.5 12a13.5 13.5 0 1 0 27 0a13.5 13.5 0 1 0 -27 0ZM-24.8 12a12.8 12.8 0 1 0 25.6 0a12.8 12.8 0 1 0 -25.6 0ZM-21.5 12a9.5 9.5 0 1 0 19 0a9.5 9.5 0 1 0 -19 0ZM-20.9 12a8.9 8.9 0 1 0 17.8 0a8.9 8.9 0 1 0 -17.8 0Z"/><path class="r4" fill-rule="evenodd" d="M-8 12a20 20 0 1 0 40 0a20 20 0 1 0 -40 0ZM-5.5 12a17.5 17.5 0 1 0 35 0a17.5 17.5 0 1 0 -35 0ZM-4.5 12a16.5 16.5 0 1 0 33 0a16.5 16.5 0 1 0 -33 0ZM-1.5 12a13.5 13.5 0 1 0 27 0a13.5 13.5 0 1 0 -27 0ZM-0.8 12a12.8 12.8 0 1 0 25.6 0a12.8 12.8 0 1 0 -25.6 0ZM2.5 12a9.5 9.5 0 1 0 19 0a9.5 9.5 0 1 0 -19 0ZM3.1 12a8.9 8.9 0 1 0 17.8 0a8.9 8.9 0 1 0 -17.8 0Z"/></svg><span>Tarcapella</span></h3><span class="ph">In testing</span></div>
+      <p class="for">Welcome to Tarcapella, the admin app for church choirs.</p>
+      <p>Keep your member roster, dues and music library in one place, so your choir spends less time on paperwork and more time singing. Your choir keeps its own Google Sheet and Drive folder, and Tarcapella gives members and leaders a simple way to use them. We're testing it now with a parish choir in Abuja.</p>
       <h4>Getting started</h4>
-      <ol><li>Message us to join the waiting list.</li><li>We link the app to your choir's own sheet and folder.</li><li>Share the sign-in with your members.</li></ol>
-      <div class="cta"><a class="btn bl" href="https://wa.me/2348062516291?text=Hello%20TARC%2C%20I%27d%20like%20to%20ask%20about%20the%20Choir%20Admin%20app." target="_blank" rel="noopener">Ask about it</a></div>
+      <ol><li>Message us on WhatsApp to join the waiting list.</li><li>We link Tarcapella to your choir's own sheet and folder.</li><li>Share the sign-in with your members, and you're set.</li></ol>
+      <div class="cta"><a class="btn bl" href="https://wa.me/2348062516291?text=Hello%20TARC%2C%20I%27d%20like%20to%20ask%20about%20Tarcapella%20for%20our%20choir." target="_blank" rel="noopener">Ask about it</a></div>
     </article>
   </div>
 </div></section>
