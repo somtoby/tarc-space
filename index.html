@@ -6,19 +6,9 @@
 <title>TARC Group — Consulting, Spaces and Realty, Abuja</title>
 <meta name="claude:search" content="Draft group website for TARC in Abuja, Nigeria, with a home page and tabs for three divisions: TARC Consulting (strategy, AI, project advisory), TARC.SPACE (house plans, spatial design) and TARC Realty (property listings, placeholder). Visitors switch pages from the top menu or a bottom tab bar on phones and enquire by WhatsApp or email. Burnt orange and charcoal colours.">
 <meta name="description" content="TARC Group, Abuja: TARC Consulting for strategy, AI and project advisory; TARC.SPACE for house plans and spatial design; TARC Realty for property.">
-<meta name="theme-color" content="#B45F06">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TARC Group — Consulting, Spaces and Realty, Abuja</title>
-<meta name="claude:search" content="Draft group website for TARC in Abuja, Nigeria, with a home page and tabs for three divisions: TARC Consulting (strategy, AI, project advisory), TARC.SPACE (house plans, spatial design) and TARC Realty (property listings, placeholder). Visitors switch pages from the top menu or a bottom tab bar on phones and enquire by WhatsApp or email. Burnt orange and charcoal colours.">
-<meta name="description" content="TARC Group, Abuja: TARC Consulting for strategy, AI and project advisory; TARC.SPACE for house plans and spatial design; TARC Realty for property.">
-<meta name="theme-color" content="#B45F06">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
+<script>try{var t=localStorage.getItem('tarc-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -52,9 +42,19 @@ p{margin:0 0 14px}
 /* header */
 header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 header .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
-.logo{display:flex;align-items:center;gap:6px;text-decoration:none;font:400 21px var(--disp);color:var(--ink);letter-spacing:.04em}
+.logo{display:flex;align-items:flex-end;gap:6px;text-decoration:none;font:400 23px var(--disp);color:var(--ink);letter-spacing:.04em}
+.logo span{line-height:1;margin-bottom:var(--bl,6px)}
 .logo b{color:var(--or)}
-.logo img{height:38px;width:auto;background:#fff;border-radius:4px}
+.logo img{height:38px;width:auto}
+img.dk{display:none}
+:root[data-theme=dark] img.lt{display:none}:root[data-theme=dark] img.dk{display:block}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) img.lt{display:none}:root:not([data-theme=light]) img.dk{display:block}}
+.hd-r{display:flex;align-items:center;gap:20px}
+.tt{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.tt:hover{border-color:var(--ink)}.tt:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.tt svg{width:18px;height:18px}.tt .mo{display:none}
+:root[data-theme=dark] .tt .su{display:none}:root[data-theme=dark] .tt .mo{display:block}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tt .su{display:none}:root:not([data-theme=light]) .tt .mo{display:block}}
 nav{display:flex;gap:26px;font-size:15px}
 nav a{text-decoration:none;color:var(--mute);padding-block:4px;border-bottom:1px solid transparent}
 nav a:hover{color:var(--ink)}
@@ -132,8 +132,8 @@ nav a.cur{color:var(--ink);border-bottom-color:var(--or)}
 </head>
 <body>
 <header><div class="w">
-  <a class="logo" href="#home" aria-label="TARC home"><img src="logo.png" alt="" width="387" height="189"><span><b>.</b>SPACE</span></a>
-  <nav><a href="#home" data-v="home">Home</a><a href="#consulting" data-v="consulting">Consulting</a><a href="#spaces" data-v="spaces">Spaces</a><a href="#realty" data-v="realty">Realty</a></nav>
+  <a class="logo" href="#home" aria-label="TARC home"><img class="lt" src="logo.png" alt="" width="387" height="189"><img class="dk" src="logo-dark.png" alt="" width="387" height="189"><span><b>.</b>SPACE</span></a>
+  <div class="hd-r"><nav><a href="#home" data-v="home">Home</a><a href="#consulting" data-v="consulting">Consulting</a><a href="#spaces" data-v="spaces">Spaces</a><a href="#realty" data-v="realty">Realty</a></nav><button class="tt" type="button" id="tt" aria-label="Switch to dark mode"><svg class="su" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="mo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button></div>
 </div></header>
 
 <main id="top">
@@ -186,7 +186,7 @@ nav a.cur{color:var(--ink);border-bottom-color:var(--or)}
     <p>We help businesses, institutions and project owners work smarter, adopt AI with care, and keep projects on time and on budget.</p>
     <div class="cta"><a class="btn bo" href="https://wa.me/2348062516291?text=Hello%20TARC%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">Book a conversation</a></div>
   </div>
-  <div class="lg"><img src="logo-consulting.png" alt="TARC Consulting logo" width="387" height="192"></div>
+  <div class="lg"><img class="lt" src="logo-consulting.png" alt="TARC Consulting logo" width="387" height="192"><img class="dk" src="logo-consulting-dark.png" alt="TARC Consulting logo" width="387" height="192"></div>
 </div></div>
 <section><div class="w">
   <h2>What we do</h2>
@@ -357,6 +357,12 @@ const show=()=>{let v=location.hash.slice(1);if(!views.includes(v))v='home';
 addEventListener('hashchange',show);show();
 document.querySelectorAll('[data-jump]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.getElementById(a.dataset.jump).scrollIntoView()}));
 document.getElementById('yr').textContent=new Date().getFullYear();
+
+ var tt=document.getElementById('tt'),mq=matchMedia('(prefers-color-scheme: dark)');
+ function cur(){return document.documentElement.dataset.theme||(mq.matches?'dark':'light')}
+ function lab(){tt.setAttribute('aria-label',cur()==='dark'?'Switch to light mode':'Switch to dark mode')}
+ tt.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('tarc-theme',n)}catch(e){}lab()});
+ mq.addEventListener('change',lab);lab();
 }
 </script>
 </body>
