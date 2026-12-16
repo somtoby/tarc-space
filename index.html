@@ -42,13 +42,16 @@ p{margin:0 0 14px}
 /* header */
 header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 header .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
-.logo{display:flex;align-items:flex-end;gap:6px;text-decoration:none;font:400 23px var(--disp);color:var(--ink);letter-spacing:.04em}
-.logo span{line-height:1;margin-bottom:var(--bl,5px)}
+.logo{display:block;white-space:nowrap;line-height:1;text-decoration:none;font:400 23px var(--disp);color:var(--ink);letter-spacing:.04em}
 .logo b{color:var(--or)}
 .logo img{height:38px;width:auto}
 img.dk{display:none}
 :root[data-theme=dark] img.lt{display:none}:root[data-theme=dark] img.dk{display:block}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) img.lt{display:none}:root:not([data-theme=light]) img.dk{display:block}}
+/* sit the logo's lettering on the text baseline: ink bottom is 32/189 of the image above its bottom edge */
+.logo img.lt,:root[data-theme=dark] .logo img.dk{display:inline-block;vertical-align:calc(-38px * 32 / 189);margin-right:6px}
+.logo img.dk,:root[data-theme=dark] .logo img.lt{display:none}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .logo img.dk{display:inline-block}:root:not([data-theme=light]) .logo img.lt{display:none}}
 .hd-r{display:flex;align-items:center;gap:20px}
 .tt{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
 .tt:hover{border-color:var(--ink)}.tt:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
