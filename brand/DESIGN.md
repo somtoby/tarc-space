@@ -174,6 +174,23 @@ Real lines from the site:
 ## Motion
 
 - Short and quiet: hover colour changes 0.15s; page switch fades and rises 12px in 0.34s. Under reduced motion, no animation and no smooth scroll.
+- Motion tokens: `t-fast` 0.15s (colour, fades), `t-med` 0.25s (menus, toggles), `t-slow` 0.34s (page switch, pill glide, expanding fields); `ease` cubic-bezier(.2,.8,.2,1); `ease-spring` cubic-bezier(.34,1.4,.64,1) only for the pill glide.
+- CSS first. Script only where an action must finish (hold to confirm, a load, an upload). Animate `transform` and `opacity`; avoid animating layout except a field's width.
+- Reduced motion turns every decorative transition off. Fills that show real time or real progress (hold to confirm, upload bar) stay but move linearly.
+
+### Seven approved patterns (preview: `/mockups/transitions/`, not on live pages yet)
+
+| pattern | what it does | tarc.space | tarcKeeper | Tarcapella |
+|---|---|---|---|---|
+| Toggle squash | switch knob stretches while pressed, then settles | theme switch | settings | settings |
+| Tap pill glide | segmented control; ink pill slides to the tapped option | none yet | List / Cards / Groups on Patients | List / Cards / Groups on Members, Songs |
+| Search expand | search icon opens into a field on focus, stays open while it has text | none yet | header search | song and member search |
+| Hold to confirm | press and hold 1.2s; orange fill shows time left; release cancels | none | delete a record or visit | delete a member, song or payment |
+| Skeleton handoff | grey shapes hold the space, real content fades in on top, no layout jump | Spaces listings if they load data | lists while Supabase answers | lists while Sheets answer |
+| Button to progress | the pressed button becomes the progress bar, then shows done | none | exam photo and form uploads | music sheet and photo uploads |
+| Origin-aware menu | menu scales from the corner of the button that opened it (0.96 to 1, opacity 0 to 1) | Tools hover menu; phone Tools sheet grows up from its tab | row menus | row menus |
+
+Skipped on purpose: magnetic buttons, velocity tilt and liquid like-hearts (heavier script, little use on phones).
 
 ## Logos and icons
 

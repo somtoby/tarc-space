@@ -3,6 +3,7 @@
 This repo is worked on by Claude (main agent) and, while Claude is away, by other tools such as Google Antigravity.
 
 ## Read first
+0. `brand/CONTEXT-PROTOCOL.md` (how to save tokens and keep context lean) and `brand/DESIGN.md` (the look).
 1. `../tarc-ops/status/tarc-space-website.md` (clone github.com/somtoby/tarc-ops next to this repo if it isn't there) for the goal, decisions and next steps.
 2. Notes in `../tarc-ops/inbox/` that aren't in `inbox/done/`, in case your task is already covered.
 3. `git pull` in both repos before you start.
