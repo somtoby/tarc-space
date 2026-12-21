@@ -19,8 +19,8 @@ How tarc.space gets found on Google, Bing and AI answers. Written as a reusable 
 ## Automation [generic]
 `.github/workflows/seo.yml` runs on every push to `main`:
 1. `seo_check.py` fails the run if a sitemap page lacks a title, description, canonical, icon, share image or valid structured data.
-2. Lighthouse scores SEO, accessibility and speed (report saved as a run artifact).
-3. `indexnow.py` tells Bing (which also feeds ChatGPT and Copilot search), Yandex, Seznam and Naver which pages changed. Google doesn't use IndexNow: it reads the sitemap through Search Console.
+2. After a two-minute wait for GitHub Pages, `indexnow.py` tells Bing (which also feeds ChatGPT and Copilot search), Yandex, Seznam and Naver which pages changed. Google doesn't use IndexNow: it reads the sitemap through Search Console.
+3. Lighthouse scores the live pages for SEO, accessibility and speed (report saved as a run artifact).
 
 ## Apps behind a sign-in [generic]
 The sign-in page of an app (e.g. somtoby.github.io/tarckeeper) is marked `noindex`, so search results point to the product page instead of a login box.
