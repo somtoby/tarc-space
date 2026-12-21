@@ -178,7 +178,7 @@ Real lines from the site:
 - CSS first. Script only where an action must finish (hold to confirm, a load, an upload). Animate `transform` and `opacity`; avoid animating layout except a field's width.
 - Reduced motion turns every decorative transition off. Fills that show real time or real progress (hold to confirm, upload bar) stay but move linearly.
 
-### Seven approved patterns (preview: `/mockups/transitions/`)
+### Seven approved patterns (live on the site)
 
 Live on tarc.space since 19 Dec 2026: toggle squash (theme button squashes on press), pill glide (orange underline in the desktop nav and orange bar on the phone tab bar slide to the current page), origin-aware menu (Tools menu and phone Tools sheet). The other four wait for the app builds.
 

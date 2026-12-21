@@ -1,6 +1,5 @@
 # tarc.space: everything public may be crawled, including by AI search crawlers.
 User-agent: *
 Allow: /
-Disallow: /mockups/
 
 Sitemap: https://tarc.space/sitemap.xml
