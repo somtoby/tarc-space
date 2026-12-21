@@ -134,7 +134,7 @@ Real lines from the site:
 
 - Brand: **TARC.SPACE** (all caps, with the dot). Group: **TARC Group**. Arms: **TARC.SPACE** (spatial design), **TARC Consulting** (management, project coordination, AI education), **TARC Realty** (listings, lettings, management; coming soon).
 - Site pages, in nav order: Home, Spaces, Consulting, Realty, Tools. A rename of Tools to "Toolkit" has been discussed and is not live.
-- Apps under Tools, each with its own landing page: **tarcKeeper** (clinic and business records, tarc.space/tarckeeper) and **Tarcapella** (admin for church choirs, tarc.space/tarcapella). Write the names exactly so: lower-case "tarc" + "Keeper"; "Tarc" + "apella".
+- Apps under Tools, each with its own landing page: **tarcKeeper** (clinic and business records, tarc.space/tarckeeper) and **Tarcapella** (admin for choirs, tarc.space/tarcapella). Write the names exactly so: lower-case "tarc" + "Keeper"; "Tarc" + "apella".
 
 ## Colour
 
