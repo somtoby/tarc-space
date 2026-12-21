@@ -1,0 +1,13 @@
+# TARC Group (tarc.space)
+
+> TARC Group is a company in Abuja, Nigeria with three arms: TARC Consulting (strategy, AI and project advisory), TARC.SPACE (house plans and spatial design) and TARC Realty (property). It also makes small business apps.
+
+## Apps
+
+- [tarcKeeper](https://tarc.space/tarckeeper/): tarcKeeper (one word, spelled t-a-r-c-K-e-e-p-e-r) is a patient records app for small clinics, made by TARC. It keeps patient records, intake forms sent on WhatsApp and visit history in one secure place, with a staff-only sign-in. It was built first for eye clinics in Abuja; each clinic gets its own private space.
+- [Tarcapella](https://tarc.space/tarcapella/): Tarcapella is an admin app for church choirs: members, dues and the music library in the choir's own Google Sheet.
+
+## Contact
+
+- Email: tobyc@tarc.space
+- WhatsApp: +234 806 251 6291
